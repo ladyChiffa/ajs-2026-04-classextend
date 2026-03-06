@@ -13,4 +13,21 @@ export default class Character {
         this.attack = 0;
         this.defence = 0;
     }
+
+    levelUp() {
+        if(this.health <= 0) {
+            throw new Error("Unable to level up a dead one");
+        }
+        this.level++;
+        this.attack += Math.ceil(this.attack * 0.2);
+        this.defence += Math.ceil(this.defence * 0.2);
+        this.health = 100;
+    }
+
+    damage(points) {
+        this.health -= Math.ceil(points * (1 - this.defence / 100));
+        if (this.health <= 0) {
+            this.health = 0;
+        }
+    }
 }

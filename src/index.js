@@ -1,15 +1,9 @@
-import './Bowman';
-import './Swordsman';
-import './Magician';
-import './Daemon';
-import './Undead';
-import './Zombie';
-import Swordsman from './Swordsman';
-import Bowman from './Bowman';
-import Magician from './Magician';
-import Daemon from './Daemon';
-import Undead from './Undead';
-import Zombie from './Zombie';
+import Swordsman from './js/Swordsman';
+import Bowman from './js/Bowman';
+import Magician from './js/Magician';
+import Daemon from './js/Daemon';
+import Undead from './js/Undead';
+import Zombie from './js/Zombie';
 
 const fighter1 = new Bowman("Angry");
 const fighter2 = new Swordsman("Lesley");
